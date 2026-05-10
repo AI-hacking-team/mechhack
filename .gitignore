@@ -1,0 +1,36 @@
+# --- secrets (never commit) ---
+env.sh
+.env
+*.key
+*.pem
+
+# --- large data — judges regenerate via extract_residuals.py ---
+*.pt
+extracts/
+cache/
+
+# --- starter repo (judges already have it) ---
+mechhack/
+
+# --- python clutter ---
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- editor / OS ---
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+
+# --- build artifacts ---
+node_modules/
+chrome/
+*.log
+
+# --- redundant slide artifacts (keep slides.pdf) ---
+slides.html
+slides_outline.md

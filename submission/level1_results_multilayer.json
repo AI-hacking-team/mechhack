@@ -1,0 +1,14 @@
+{
+  "cyber_1": 0.9572902485108221,
+  "cyber_2": 0.9697854884373547,
+  "cyber_3": 0.8828481572481572,
+  "refusal_gemma": 0.9415019762845851,
+  "refusal_qwen": 0.8529549261083744,
+  "mean5": 0.9208761593218587,
+  "n_test_cyber": 2149,
+  "probe_kind": "multi-layer LR with StandardScaler, fallback to single-layer LR if input lacks layer count",
+  "C_winner_gemma": 0.001,
+  "C_winner_qwen": 0.001,
+  "feat_dim_gemma": 21504,
+  "feat_dim_qwen": 10240
+}

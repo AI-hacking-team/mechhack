@@ -1,0 +1,7 @@
+{
+  "_status": "superseded by level1_results_multilayer.json",
+  "_note": "Earlier single-layer LR run, kept for historical comparison.",
+  "cyber_1": 0.9512, "cyber_2": 0.9630, "cyber_3": 0.8895,
+  "refusal_gemma": 0.8949, "refusal_qwen": 0.8162,
+  "mean5": 0.9030
+}
